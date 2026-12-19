@@ -1,4 +1,4 @@
-![知阶 Knowledge Ladder](docs/competition/知阶-封面.png)
+![知阶 Knowledge Ladder](docs/competition/知阶-封面-升级版.png)
 
 # 知阶 Knowledge Ladder｜科研阅读插件 v0.14.0
 
