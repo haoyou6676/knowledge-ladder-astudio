@@ -1,3 +1,5 @@
+![知阶 Knowledge Ladder](docs/competition/知阶-封面.png)
+
 # 知阶 Knowledge Ladder｜科研阅读插件 v0.14.0
 
 **从看不懂的词出发，沿着前置知识走下去，再带着理解回到原文。**
