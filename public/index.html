@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>知阶 · 论文精读</title>
+    <link rel="icon" href="logo.svg" />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header>
+      <div class="brand">
+        <img src="logo.svg" alt="" width="36" /><b>知阶</b
+        ><span>Knowledge Ladder</span>
+      </div>
+      <nav>
+        <button class="on" data-do="reader">
+          <i data-i="book"></i>论文精读</button
+        ><button data-do="library"><i data-i="library"></i>知识库</button
+        >
+      </nav>
+      <div class="space"></div>
+      <button data-do="settings" id="status" title="AStudio 精讲" aria-label="AStudio 精讲">
+        <u class="off"></u><span>AStudio 精讲</span></button
+      ><button class="square" data-do="help" title="使用帮助">
+        <i data-i="help"></i></button
+      ><button class="outline" data-do="discover" aria-label="搜论文" title="搜论文">
+        <i data-i="search"></i><span>搜论文</span></button
+      >
+    </header>
+    <main>
+      <section id="doc">
+        <div class="toolbar">
+          <button data-do="papers" class="papername">
+            <i data-i="file"></i><b id="filename"></b><i data-i="down"></i>
+          </button>
+          <div class="space"></div>
+          <div class="tools">
+            <button data-do="prev" title="上一页"><i data-i="left"></i></button
+            ><input id="page" aria-label="页码" inputmode="numeric" /><span
+              id="total"
+            ></span
+            ><button data-do="next" title="下一页">
+              <i data-i="right"></i>
+            </button>
+          </div>
+          <div class="tools">
+            <button data-do="minus" title="缩小"><i data-i="minus"></i></button
+            ><button data-do="reset" id="zoom" title="重置缩放">100%</button
+            ><button data-do="plus" title="放大"><i data-i="plus"></i></button>
+          </div>
+          <button class="square" data-do="focus" title="切换专注模式">
+            <i data-i="expand"></i>
+          </button>
+        </div>
+        <div id="stage"><div id="sheet"></div></div>
+        <div id="hint">
+          <i data-i="pointer"></i
+          ><span id="guidance">选词解释 · 大写缩写可查全称</span
+          ><span class="space"></span><span id="info"></span>
+        </div>
+      </section>
+      <aside>
+        <div class="tabs">
+          <button data-do="concept" class="on">
+            <i data-i="spark"></i>划选精讲</button
+          ><button data-do="tree"><i data-i="tree"></i>知识树</button>
+          <button data-do="guide" hidden>导读</button>
+          <div class="space"></div>
+          <button data-do="find" title="手动查询">
+            <i data-i="search"></i></button
+          ><button data-do="history" title="查阅记录">
+            <i data-i="clock"></i>
+          </button>
+        </div>
+        <div id="readerBar"></div>
+        <div id="detail"></div>
+        <div id="actions"></div>
+      </aside>
+    </main>
+    <div id="pop" role="group" aria-label="划词操作" hidden>
+      <button data-do="selection" class="primary">精讲这句</button
+      ><button data-do="otherMode" hidden>解释术语</button
+      ><button data-do="trace" hidden>查全称</button
+      ><button data-do="claim" hidden>读结论</button>
+    </div>
+    <input type="file" id="file" hidden accept=".pdf,.txt,.md" />
+    <dialog></dialog>
+    <div id="toast" role="status"></div>
+    <script type="module" src="app.js"></script>
+  </body>
+</html>

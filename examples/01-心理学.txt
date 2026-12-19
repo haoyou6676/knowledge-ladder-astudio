@@ -1,0 +1,6 @@
+注意力研究 A  ·  认知心理学
+教学用自拟片段，不是已发表论文或实验结果。
+
+Participants were asked to watch a rapid sequence of letters and press a key whenever a blue target appeared. In this task, attention refers to a participant’s ability to focus on the target while ignoring distracting letters. We use response time and error rate to describe performance.
+
+阅读任务：查找 attention。是谁在分配注意力？可以用什么指标观察它？

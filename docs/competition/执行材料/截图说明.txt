@@ -1,0 +1,5 @@
+本次新增实测截图：
+1. 实际操作-论文精读主页.png：本机知阶阅读器，加载 Attention Is All You Need，显示原文、知识图和“讲解背景”。
+2. 知阶-免码授权界面.png：选中原句后进入 AStudio 精讲授权界面，显示无需手抄接力码的操作说明。
+3. AStudio-连接状态.png / AStudio-技能入口.png / AStudio-开发修订记录.png / AStudio-项目评审记录.png：AStudio 原生执行材料。
+说明：截图 1、2 是本机实际页面；截图 2 展示免码授权等待工具读取的真实链路。它不是 Spark-X2.6 生成结果截图，提交时请把 AStudio 原生截图与 /init 或录屏一起作为执行实据。

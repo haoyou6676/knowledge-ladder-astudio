@@ -1,0 +1,6 @@
+注意力研究 B  ·  自然语言处理
+教学用自拟片段，不是已发表论文或实验结果。
+
+In our translation model, attention refers to a weighted combination of value vectors. We compare each query against the keys of the input tokens. Softmax converts the scaled scores into weights, which determine how much each value contributes to the output.
+
+阅读任务：查找 attention。是谁在计算权重？接着追问 Softmax。
